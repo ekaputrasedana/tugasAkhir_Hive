@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Post - GoWrite</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/pages/post.css" />
+  </head>
+  <body>
+    <!-- Header (same as index.html) -->
+
+    <main class="container">
+      <div class="create-post-container">
+        <h1>Create New Post</h1>
+
+        <form id="post-form">
+          <div class="form-group">
+            <input type="text" id="post-title" placeholder="Post Title" required />
+          </div>
+
+          <div class="form-group">
+            <textarea id="post-body" placeholder="Write your content here..." required></textarea>
+          </div>
+
+          <div class="form-group">
+            <input type="text" id="post-tags" placeholder="Add tags (comma separated)" />
+          </div>
+
+          <div class="form-actions">
+            <button type="button" class="btn-outline">Add Image</button>
+            <button type="submit" class="btn-primary">Publish Post</button>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <script src="../js/hive/posts.js" type="module"></script>
+  </body>
+</html>

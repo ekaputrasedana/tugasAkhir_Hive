@@ -1,0 +1,19 @@
+{
+  "name": "hive-blog-clone",
+  "version": "1.0.0",
+  "description": "A simple Hive blog clone with posting and reading capabilities",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@hiveio/dhive": "^1.0.1",
+    "express": "^4.17.1"
+  },
+  "devDependencies": {
+    "jest": "^27.0.6"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}

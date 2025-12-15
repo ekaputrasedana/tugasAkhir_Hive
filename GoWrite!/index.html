@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GoWrite - Decentralized Blogging</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="icon" href="./assets/favicon.ico" />
+    <script src="https://unpkg.com/@hiveio/dhive@latest/dist/dhive.min.js"></script>
+    <script src="https://hive-keychain.com/hivekeychain.js"></script>
+  </head>
+  <body>
+    <!-- Header Section -->
+    <header class="main-header">
+      <div class="container">
+        <a href="/" class="logo">
+          <img src="./assets/logo.png" alt="GoWrite Logo" />
+          <span>GoWrite</span>
+        </a>
+
+        <nav class="main-nav">
+          <ul>
+            <li>
+              <a href="/" class="active"><i class="fas fa-home"></i> Home</a>
+            </li>
+            <li>
+              <a href="#trending"><i class="fas fa-fire"></i> Trending</a>
+            </li>
+            <li>
+              <a href="#communities"><i class="fas fa-users"></i> Communities</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="user-actions">
+          <div id="login-section">
+            <input type="text" id="username" placeholder="Hive username" />
+            <button id="login-btn" class="btn-primary">Login</button>
+          </div>
+          <div id="user-profile" class="hidden">
+            <div class="avatar" id="user-avatar"></div>
+            <div class="user-menu">
+              <!-- Dropdown menu -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+      <div class="content-wrapper">
+        <section class="feed-container">
+          <div class="create-post-card">
+            <textarea placeholder="What's on your mind?"></textarea>
+            <div class="post-actions">
+              <button class="btn-outline">Add Image</button>
+              <button class="btn-primary">Post</button>
+            </div>
+          </div>
+
+          <div id="posts-feed">
+            <!-- Posts will be loaded here -->
+          </div>
+        </section>
+
+        <aside class="sidebar">
+          <div class="trending-communities">
+            <h3>Trending Communities</h3>
+            <ul id="communities-list">
+              <!-- Communities will be loaded here -->
+            </ul>
+          </div>
+
+          <div class="blockchain-stats">
+            <h3>Hive Stats</h3>
+            <div class="stats-grid">
+              <!-- Stats will be loaded here -->
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+      <div class="container">
+        <div class="footer-links">
+          <!-- Footer navigation -->
+        </div>
+        <div class="copyright">&copy; 2023 GoWrite. Powered by Hive Blockchain.</div>
+      </div>
+    </footer>
+
+    <script src="./js/main.js" type="module"></script>
+  </body>
+</html>
